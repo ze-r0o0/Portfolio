@@ -1,0 +1,78 @@
+
+
+
+
+header {
+    background-color: #FFFFFF; /* white background */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* subtle shadow for depth */
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+body {
+    padding-top: 50px;
+}
+
+.horizontal-nav {
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+}
+
+/* Logo */
+.horizontal-nav .logo img {
+    height: 60px; /* adjust as needed */
+    width: auto;
+    display: block;
+    margin-right: 16px;
+}
+.horizontal-nav .p {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333333;
+}
+/* Keep the list of links on the right */
+.horizontal-nav ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: auto;
+
+}
+
+/* Preserve equal spacing for items if desired */
+.horizontal-nav li {
+    flex: 1;
+}
+
+/* Style only the links inside the UL (not the logo anchor) */
+.horizontal-nav ul a {
+    display: block;
+    padding: 15px 25px;
+    color: black;
+    text-decoration: none;
+    text-align: center;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+.horizontal-nav ul a:hover {
+    color: #FF3C38;
+    text-shadow: 0 0 10px rgba(255,255,255,0.35);
+    background: #DBDBDB;
+    border-radius: 10px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    margin-top: 5px;
+
+}
+.horizontal-nav ul a.active {
+    color: #FF3C38;
+    text-shadow: 0 0 10px rgba(255,255,255,0.35);
+    background: #DBDBDB;
+    border-radius: 10px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    margin-top: 5px;
+
+}
